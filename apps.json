@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11",
+  "developerId": "4667732062999143241",
+  "developerUrl": "https://play.google.com/store/apps/dev?id=4667732062999143241",
+  "apps": [
+    {
+      "id": "lingora",
+      "packageName": "com.sufu.screentranslate",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/lingora.png",
+      "order": 1,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Lingora",
+          "desc": "Screen & Game Translator",
+          "intro": "Instant floating translation for games, comics, and any screen text without leaving your app."
+        },
+        "zh-CN": {
+          "name": "Lingora",
+          "desc": "屏幕与游戏漫画浮窗翻译",
+          "intro": "无需切出当前画面，悬浮一键实时翻译外语游戏、漫画与全屏文字内容。"
+        },
+        "zh-TW": {
+          "name": "Lingora",
+          "desc": "螢幕與遊戲漫畫浮窗翻譯",
+          "intro": "無需切換目前畫面，懸浮一鍵即時翻譯外語遊戲、漫畫與全螢幕文字。"
+        },
+        "ja": {
+          "name": "Lingora",
+          "desc": "画面＆ゲーム翻訳ツール",
+          "intro": "アプリを切り替えずに、ゲームや漫画、画面上のテキストをフローティング翻訳。"
+        },
+        "ko": {
+          "name": "Lingora",
+          "desc": "화면 & 게임 실시간 번역",
+          "intro": "앱을 나가지 않고 게임, 만화 및 화면 텍스트를 즉시 플로팅 번역합니다."
+        },
+        "es": {
+          "name": "Lingora",
+          "desc": "Traductor de pantalla y juegos",
+          "intro": "Traducción flotante instantánea para juegos, cómics y cualquier texto en pantalla."
+        },
+        "pt-BR": {
+          "name": "Lingora",
+          "desc": "Tradutor de tela e jogos",
+          "intro": "Tradução flutuante instantânea para jogos, quadrinhos e qualquer texto na tela."
+        },
+        "de": {
+          "name": "Lingora",
+          "desc": "Bildschirm- & Spielübersetzer",
+          "intro": "Sofortige schwebende Übersetzung für Spiele, Comics und Bildschirmtexte."
+        },
+        "fr": {
+          "name": "Lingora",
+          "desc": "Traducteur d'écran et de jeux",
+          "intro": "Traduction flottante instantanée pour jeux, BD et tout texte à l'écran."
+        },
+        "hi": {
+          "name": "Lingora",
+          "desc": "स्क्रीन व गेम अनुवादक",
+          "intro": "ऐप छोड़े बिना गेम्स, कॉमिक्स और स्क्रीन टेक्स्ट का तुरंत फ़्लोटिंग अनुवाद।"
+        },
+        "id": {
+          "name": "Lingora",
+          "desc": "Penerjemah Layar & Game",
+          "intro": "Terjemahan mengambang instan untuk game, komik, dan teks layar apa pun."
+        },
+        "vi": {
+          "name": "Lingora",
+          "desc": "Dịch màn hình & game tức thì",
+          "intro": "Dịch nổi tức thì cho game, truyện tranh và mọi văn bản trên màn hình."
+        }
+      }
+    },
+    {
+      "id": "tapflow",
+      "packageName": "com.sufu.tapflow",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/tapflow.png",
+      "order": 2,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "TapFlow",
+          "desc": "Auto Clicker & Macro",
+          "intro": "Visual multi-point touch automation and gesture macros to save time on repetitive mobile tasks."
+        },
+        "zh-CN": {
+          "name": "灵触 TapFlow",
+          "desc": "自动连点器与触控宏",
+          "intro": "可视化多点连点与手势宏编排工具，轻松接管手机上的重复触控流程。"
+        },
+        "zh-TW": {
+          "name": "TapFlow",
+          "desc": "自動連點器與觸控巨集",
+          "intro": "視覺化多點連點與手勢巨集編排工具，輕鬆接管手機上的重複操作。"
+        },
+        "ja": {
+          "name": "TapFlow",
+          "desc": "自動連打＆タッチマクロ",
+          "intro": "複数ポイントのタップやスワイプを自動化して、繰り返し操作を省力化。"
+        },
+        "ko": {
+          "name": "TapFlow",
+          "desc": "오토 클리커 & 매크로",
+          "intro": "반복되는 모바일 작업을 자동화하는 직관적인 멀티포인트 터치 매크로."
+        },
+        "es": {
+          "name": "TapFlow",
+          "desc": "Autoclicker y macros táctiles",
+          "intro": "Automatización visual de toques multipunto y gestos para ahorrar tiempo."
+        },
+        "pt-BR": {
+          "name": "TapFlow",
+          "desc": "Auto Clicker e Macros",
+          "intro": "Automação visual de toques multiponto e gestos para economizar tempo no celular."
+        },
+        "de": {
+          "name": "TapFlow",
+          "desc": "Auto-Clicker & Touch-Makros",
+          "intro": "Visuelle Multipunkt-Klickautomatisierung und Gestenmakros für den Alltag."
+        },
+        "fr": {
+          "name": "TapFlow",
+          "desc": "Autoclicker et macros tactiles",
+          "intro": "Automatisation visuelle de clics multipoints et gestes pour gagner du temps."
+        },
+        "hi": {
+          "name": "TapFlow",
+          "desc": "ऑटो क्लिकर व टच मैक्रो",
+          "intro": "दोहराए जाने वाले मोबाइल कामों के लिए आसान मल्टी-पॉइंट टच ऑटोमेशन।"
+        },
+        "id": {
+          "name": "TapFlow",
+          "desc": "Auto Clicker & Makro",
+          "intro": "Otomatisasi ketukan multi-titik dan makro gestur untuk hemat waktu."
+        },
+        "vi": {
+          "name": "TapFlow",
+          "desc": "Tự động nhấn & Macro cử chỉ",
+          "intro": "Tự động hoá chạm đa điểm và cử chỉ trực quan giúp tiết kiệm thời gian."
+        }
+      }
+    },
+    {
+      "id": "beatboxlab",
+      "packageName": "com.sufu.beatboxlab",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/beatboxlab.png",
+      "order": 3,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Beatbox Lab",
+          "desc": "Vocal Rhythm & Looper",
+          "intro": "Practice beatbox patterns, layer live vocal loops, and dial in punchy studio EQ right on your phone."
+        },
+        "zh-CN": {
+          "name": "Beatbox Lab",
+          "desc": "人声节奏与循环编曲",
+          "intro": "专为 Beatbox 与人声节奏练习打造，支持多轨循环录音、节拍器训练与实时人声均衡器。"
+        },
+        "zh-TW": {
+          "name": "Beatbox Lab",
+          "desc": "人聲節奏與循環編曲",
+          "intro": "專為 Beatbox 與人聲節奏練習打造，支援多軌循環錄音、節拍訓練與即時人聲等化器。"
+        },
+        "ja": {
+          "name": "Beatbox Lab",
+          "desc": "ボーカルリズム＆ルーパー",
+          "intro": "ビートボックスのパターン練習やボーカルループ録音、スタジオ品質のEQ調整をスマホひとつで。"
+        },
+        "ko": {
+          "name": "Beatbox Lab",
+          "desc": "보컬 리듬 & 루퍼",
+          "intro": "비트박스 패턴 연습, 라이브 보컬 루프 레이어링, 스튜디오급 EQ 튜닝을 휴대폰에서 바로 즐기세요."
+        },
+        "es": {
+          "name": "Beatbox Lab",
+          "desc": "Ritmo vocal y looper",
+          "intro": "Practica patrones de beatbox, graba loops vocales en vivo y ajusta un ecualizador nítido en tu móvil."
+        },
+        "pt-BR": {
+          "name": "Beatbox Lab",
+          "desc": "Ritmo vocal e looper",
+          "intro": "Pratique batidas de beatbox, grave loops vocais em camadas e ajuste o equalizador direto no celular."
+        },
+        "de": {
+          "name": "Beatbox Lab",
+          "desc": "Vocal-Rhythmus & Looper",
+          "intro": "Übe Beatbox-Patterns, schichte Live-Vocal-Loops und forme deinen Sound mit integriertem Studio-EQ."
+        },
+        "fr": {
+          "name": "Beatbox Lab",
+          "desc": "Rythme vocal et looper",
+          "intro": "Travaillez vos rythmes beatbox, superposez vos boucles vocales et affinez votre son avec l'égaliseur."
+        },
+        "hi": {
+          "name": "Beatbox Lab",
+          "desc": "वोकल रिदम और लूपर",
+          "intro": "बीटबॉक्स पैटर्न का अभ्यास करें, लाइव वोकल लूप बनाएं और अपने फोन पर साफ स्टूडियो EQ सेट करें।"
+        },
+        "id": {
+          "name": "Beatbox Lab",
+          "desc": "Ritme Vokal & Looper",
+          "intro": "Latih pola beatbox, rekam loop vokal berlapis, dan atur EQ studio langsung dari ponsel Anda."
+        },
+        "vi": {
+          "name": "Beatbox Lab",
+          "desc": "Nhịp điệu giọng nói & Looper",
+          "intro": "Luyện tập nhịp beatbox, xếp lớp vòng lặp giọng hát trực tiếp và tinh chỉnh EQ chuẩn phòng thu."
+        }
+      }
+    },
+    {
+      "id": "pixelpatch",
+      "packageName": "com.sufu.photo.mark",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/pixelpatch.png",
+      "order": 4,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Pixel Patch",
+          "desc": "AI Auto Photo Blur",
+          "intro": "One-tap on-device AI face & privacy mosaic protection before sharing photos anywhere."
+        },
+        "zh-CN": {
+          "name": "Pixel Patch",
+          "desc": "AI 自动人脸打码马赛克",
+          "intro": "本地离线 AI 一键识别人物与隐私区域，晒图前快速完成自然遮挡与打码。"
+        },
+        "zh-TW": {
+          "name": "Pixel Patch",
+          "desc": "AI 自動人臉打碼馬賽克",
+          "intro": "本機離線 AI 一鍵辨識人物與隱私區域，分享照片前快速完成自然遮擋。"
+        },
+        "ja": {
+          "name": "Pixel Patch",
+          "desc": "AI 自動顔モザイク加工",
+          "intro": "端末内 AI が顔やプライバシー部分を自動認識し、共有前にワンタップでぼかし保護。"
+        },
+        "ko": {
+          "name": "Pixel Patch",
+          "desc": "AI 자동 얼굴 모자이크",
+          "intro": "사진 공유 전 온디바이스 AI가 얼굴과 개인정보를 원탭으로 자연스럽게 가려줍니다."
+        },
+        "es": {
+          "name": "Pixel Patch",
+          "desc": "Desenfoque facial AI automático",
+          "intro": "IA local para censurar rostros y privacidad con un toque antes de compartir fotos."
+        },
+        "pt-BR": {
+          "name": "Pixel Patch",
+          "desc": "Desfoque facial AI automático",
+          "intro": "IA local para ocultar rostos e dados privados com um toque antes de compartilhar fotos."
+        },
+        "de": {
+          "name": "Pixel Patch",
+          "desc": "KI-Gesichtsverpixelung",
+          "intro": "Lokale KI erkennt Gesichter und schützt Privatsphäre mit einem Tipp vor dem Teilen."
+        },
+        "fr": {
+          "name": "Pixel Patch",
+          "desc": "Floutage IA des visages",
+          "intro": "IA locale pour flouter visages et zones privées en un geste avant partage."
+        },
+        "hi": {
+          "name": "Pixel Patch",
+          "desc": "AI ऑटो फ़ेस ब्लर",
+          "intro": "फ़ोटो शेयर करने से पहले ऑन-डिवाइस AI से एक टैप में चेहरा व प्राइवेसी ब्लर करें।"
+        },
+        "id": {
+          "name": "Pixel Patch",
+          "desc": "AI Blur Wajah Otomatis",
+          "intro": "AI lokal satu ketukan untuk menyensor wajah & privasi sebelum berbagi foto."
+        },
+        "vi": {
+          "name": "Pixel Patch",
+          "desc": "AI tự động làm mờ khuôn mặt",
+          "intro": "AI ngoại tuyến một chạm che khuôn mặt và vùng riêng tư trước khi chia sẻ ảnh."
+        }
+      }
+    },
+    {
+      "id": "clock",
+      "packageName": "com.sufu.clock",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/clock.png",
+      "order": 5,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Dada Clock",
+          "desc": "StandBy & Flip Clock",
+          "intro": "Minimalist desk flip clock and StandBy charging widgets crafted for calm focus sessions."
+        },
+        "zh-CN": {
+          "name": "嗒嗒时钟",
+          "desc": "StandBy 翻页与桌面时钟",
+          "intro": "高颜值翻页时钟与充电待机桌面组件，陪你进入安静纯粹的专注时刻。"
+        },
+        "zh-TW": {
+          "name": "嗒嗒時鐘",
+          "desc": "StandBy 翻頁與桌面時鐘",
+          "intro": "極簡翻頁時鐘與充電待機桌面元件，陪你進入安靜純粹的專注時刻。"
+        },
+        "ja": {
+          "name": "Dada Clock",
+          "desc": "StandBy ＆ パタパタ時計",
+          "intro": "集中タイムや充電中のデスクを美しく彩るミニマルなフリップ時計。"
+        },
+        "ko": {
+          "name": "Dada Clock",
+          "desc": "StandBy 플립 데스크 시계",
+          "intro": "차분한 집중 시간을 위한 미니멀 플립 시계와 충전 대기 위젯."
+        },
+        "es": {
+          "name": "Dada Clock",
+          "desc": "Reloj abatible y modo StandBy",
+          "intro": "Reloj minimalista de escritorio y widgets de carga para sesiones de concentración."
+        },
+        "pt-BR": {
+          "name": "Dada Clock",
+          "desc": "Relógio Flip e StandBy",
+          "intro": "Relógio flip minimalista de mesa e widgets de recarga para sessões de foco."
+        },
+        "de": {
+          "name": "Dada Clock",
+          "desc": "StandBy & Klappuhr",
+          "intro": "Minimalistische Schreibtisch-Klappuhr und StandBy-Widgets für ruhigen Fokus."
+        },
+        "fr": {
+          "name": "Dada Clock",
+          "desc": "Horloge à volets et StandBy",
+          "intro": "Horloge minimaliste et widgets de charge pour vos moments de concentration."
+        },
+        "hi": {
+          "name": "Dada Clock",
+          "desc": "स्टैंडबाय व फ़्लिप घड़ी",
+          "intro": "शांत फ़ोकस सत्र के लिए मिनिमलिस्ट डेस्क फ़्लिप क्लॉक और चार्जिंग विजेट।"
+        },
+        "id": {
+          "name": "Dada Clock",
+          "desc": "Jam Lipat & StandBy",
+          "intro": "Jam meja lipat minimalis dan widget pengisian untuk sesi fokus yang tenang."
+        },
+        "vi": {
+          "name": "Dada Clock",
+          "desc": "Đồng hồ lật & StandBy",
+          "intro": "Đồng hồ lật để bàn tối giản và tiện ích sạc pin cho giờ tập trung yên tĩnh."
+        }
+      }
+    },
+    {
+      "id": "lmplayer",
+      "packageName": "com.sufu.lmplayer",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/lmplayer.png",
+      "order": 6,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "LM Player",
+          "desc": "4K Local Video Player",
+          "intro": "Fast, ad-free local video player supporting 4K playback, dual subtitles, and smooth gesture controls."
+        },
+        "zh-CN": {
+          "name": "LM Player",
+          "desc": "4K 本地高清视频播放器",
+          "intro": "纯净轻快的全格式本地视频播放器，支持 4K 硬件解码、外挂双语字幕与流畅手势调节。"
+        },
+        "zh-TW": {
+          "name": "LM Player",
+          "desc": "4K 本機高畫質影片播放器",
+          "intro": "純淨輕快的全格式本機影片播放器，支援 4K 硬體解碼、外掛雙語字幕與流暢手勢操作。"
+        },
+        "ja": {
+          "name": "LM Player",
+          "desc": "4K ローカル動画プレイヤー",
+          "intro": "4K再生・外部字幕・直感的なジェスチャー操作に対応した、広告なしの軽快なローカル動画プレイヤー。"
+        },
+        "ko": {
+          "name": "LM Player",
+          "desc": "4K 로컬 동영상 플레이어",
+          "intro": "4K 재생, 듀얼 자막, 부드러운 제스처 컨트롤을 지원하는 빠르고 광고 없는 로컬 비디오 플레이어."
+        },
+        "es": {
+          "name": "LM Player",
+          "desc": "Reproductor local 4K HD",
+          "intro": "Reproductor local rápido y sin anuncios con soporte 4K, subtítulos dobles y gestos fluidos."
+        },
+        "pt-BR": {
+          "name": "LM Player",
+          "desc": "Reprodutor de vídeo 4K local",
+          "intro": "Player local rápido e sem anúncios com suporte a 4K, legendas duplas e controles por gestos."
+        },
+        "de": {
+          "name": "LM Player",
+          "desc": "4K Lokaler Videoplayer",
+          "intro": "Schneller, werbefreier Videoplayer mit 4K-Wiedergabe, doppelten Untertiteln und flüssigen Gesten."
+        },
+        "fr": {
+          "name": "LM Player",
+          "desc": "Lecteur vidéo 4K local",
+          "intro": "Lecteur local fluide et sans pub avec lecture 4K, doubles sous-titres et gestes intuitifs."
+        },
+        "hi": {
+          "name": "LM Player",
+          "desc": "4K लोकल वीडियो प्लेयर",
+          "intro": "4K प्लेबैक, ड्यूल सबटाइटल और स्मूद जेस्चर कंट्रोल वाला तेज और विज्ञापन-मुक्त वीडियो प्लेयर।"
+        },
+        "id": {
+          "name": "LM Player",
+          "desc": "Pemutar Video Lokal 4K",
+          "intro": "Pemutar video lokal cepat bebas iklan dengan dukungan 4K, subtitle ganda, dan gestur halus."
+        },
+        "vi": {
+          "name": "LM Player",
+          "desc": "Trình phát video 4K ngoại tuyến",
+          "intro": "Trình phát video cục bộ mượt mà không quảng cáo, hỗ trợ 4K, phụ đề song ngữ và cử chỉ tiện lợi."
+        }
+      }
+    },
+    {
+      "id": "klip",
+      "packageName": "com.sufu.klip",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/klip.png",
+      "order": 7,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Klip",
+          "desc": "Smart Clipboard Manager",
+          "intro": "Organize clipboard snippets, reusable templates, and fast paste workflows locally on your phone."
+        },
+        "zh-CN": {
+          "name": "Klip",
+          "desc": "智能剪贴板与工作流",
+          "intro": "轻量高效的本地剪贴板历史、常用短语与快捷粘贴工作流管家。"
+        },
+        "zh-TW": {
+          "name": "Klip",
+          "desc": "智慧剪貼簿與工作流",
+          "intro": "輕量高效的本機剪貼簿歷史、常用短語與快捷貼上管理工具。"
+        },
+        "ja": {
+          "name": "Klip",
+          "desc": "スマートクリップボード管理",
+          "intro": "コピー履歴や定型文をローカルで整理し、素早く貼り付けられるツール。"
+        },
+        "ko": {
+          "name": "Klip",
+          "desc": "스마트 클립보드 관리자",
+          "intro": "복사 기록과 자주 쓰는 문구를 기기 내에서 깔끔하게 정리하고 빠르게 붙여넣습니다."
+        },
+        "es": {
+          "name": "Klip",
+          "desc": "Gestor inteligente de portapapeles",
+          "intro": "Organiza recortes, plantillas frecuentes y pegado rápido de forma local."
+        },
+        "pt-BR": {
+          "name": "Klip",
+          "desc": "Gerenciador de área de transferência",
+          "intro": "Organize trechos copiados, modelos rápidos e colagem inteligente no seu aparelho."
+        },
+        "de": {
+          "name": "Klip",
+          "desc": "Smarter Zwischenablage-Manager",
+          "intro": "Verwalte Textbausteine, Verlauf und schnelles Einfügen lokal auf dem Gerät."
+        },
+        "fr": {
+          "name": "Klip",
+          "desc": "Gestionnaire de presse-papiers",
+          "intro": "Organisez vos extraits, modèles rapides et collages localement."
+        },
+        "hi": {
+          "name": "Klip",
+          "desc": "स्मार्ट क्लिपबोर्ड मैनेजर",
+          "intro": "अपने फ़ोन में क्लिपबोर्ड स्निपेट्स और टेम्पलेट्स को सुरक्षित व्यवस्थित रखें।"
+        },
+        "id": {
+          "name": "Klip",
+          "desc": "Manajer Papan Klip Pintar",
+          "intro": "Atur riwayat salinan, templat teks, dan tempel cepat secara lokal."
+        },
+        "vi": {
+          "name": "Klip",
+          "desc": "Quản lý bộ nhớ tạm thông minh",
+          "intro": "Sắp xếp lịch sử sao chép, mẫu văn bản và dán nhanh cục bộ trên máy."
+        }
+      }
+    },
+    {
+      "id": "carddiary",
+      "packageName": "com.sufu.beeper",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/carddiary.png",
+      "order": 8,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Card Diary",
+          "desc": "Retro Typewriter Journal",
+          "intro": "Capture daily moments as tactile typewriter cards paired with retro pixel photography."
+        },
+        "zh-CN": {
+          "name": "卡片日记",
+          "desc": "复古打字机与像素相机",
+          "intro": "像使用复古打字机一样将日常灵感印在卡片上，支持搭配氛围感像素胶片。"
+        },
+        "zh-TW": {
+          "name": "卡片日記",
+          "desc": "復古打字機與像素相機",
+          "intro": "像使用復古打字機一樣將日常靈感印在卡片上，搭配氛圍感像素膠片。"
+        },
+        "ja": {
+          "name": "Card Diary",
+          "desc": "レトロタイプライター日記",
+          "intro": "日々の出来事をレトロなタイプライターカードとピクセル写真で記録。"
+        },
+        "ko": {
+          "name": "Card Diary",
+          "desc": "레트로 타자기 다이어리",
+          "intro": "일상의 순간을 감성적인 타자기 카드와 레트로 픽셀 사진으로 기록합니다."
+        },
+        "es": {
+          "name": "Card Diary",
+          "desc": "Diario estilo máquina de escribir",
+          "intro": "Guarda tus momentos diarios en tarjetas retro con fotografía pixelada."
+        },
+        "pt-BR": {
+          "name": "Card Diary",
+          "desc": "Diário máquina de escrever",
+          "intro": "Registre momentos diários em cartões retrô com fotografia estilo pixel."
+        },
+        "de": {
+          "name": "Card Diary",
+          "desc": "Retro-Schreibmaschinen-Tagebuch",
+          "intro": "Halte Alltagsmomente als Schreibmaschinenkarten mit Retro-Pixelfotos fest."
+        },
+        "fr": {
+          "name": "Card Diary",
+          "desc": "Journal machine à écrire rétro",
+          "intro": "Capturez votre quotidien en cartes rétro accompagnées de photos pixelisées."
+        },
+        "hi": {
+          "name": "Card Diary",
+          "desc": "रेट्रो टाइपराइटर डायरी",
+          "intro": "रेट्रो पिक्सेल फ़ोटो के साथ टाइपराइटर कार्ड्स में दैनिक पल संजोएं।"
+        },
+        "id": {
+          "name": "Card Diary",
+          "desc": "Jurnal Mesin Tik Retro",
+          "intro": "Abadikan momen harian dalam kartu mesin tik dengan foto piksel retro."
+        },
+        "vi": {
+          "name": "Card Diary",
+          "desc": "Nhật ký máy đánh chữ cổ điển",
+          "intro": "Lưu giữ khoảnh khắc mỗi ngày trên thẻ máy đánh chữ cùng ảnh pixel hoài cổ."
+        }
+      }
+    },
+    {
+      "id": "cadea",
+      "packageName": "com.sufu.cadea",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/cadea.png",
+      "order": 9,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Cadea",
+          "desc": "Guided Kegel & Pelvic Care",
+          "intro": "Discreet daily pelvic floor workouts with gentle haptic pacing, private progress logs, and smart reminders."
+        },
+        "zh-CN": {
+          "name": "Cadea",
+          "desc": "凯格尔与盆底肌私密训练",
+          "intro": "温和安静的每日盆底肌训练指导，支持触感节奏提示、隐私进度记录与温和打卡提醒。"
+        },
+        "zh-TW": {
+          "name": "Cadea",
+          "desc": "凱格爾與骨盆底肌訓練",
+          "intro": "低調安心的每日骨盆底肌訓練指南，支援觸覺節奏引導、私密進度追蹤與貼心提醒。"
+        },
+        "ja": {
+          "name": "Cadea",
+          "desc": "ケーゲル＆骨盤底筋トレーニング",
+          "intro": "心地よい振動ガイドとプライバシー重視の記録で、毎日の骨盤底筋ケアを静かに続けられます。"
+        },
+        "ko": {
+          "name": "Cadea",
+          "desc": "케겔 & 골반저근 트레이너",
+          "intro": "은밀하고 차분한 매일 골반저근 운동 가이드, 진동 리듬 페이싱과 개인 기록 관리 기능을 제공합니다."
+        },
+        "es": {
+          "name": "Cadea",
+          "desc": "Ejercicios de Kegel guiados",
+          "intro": "Rutinas discretas de suelo pélvico con ritmo háptico suave, registro privado y recordatorios diarios."
+        },
+        "pt-BR": {
+          "name": "Cadea",
+          "desc": "Treino guiado de Kegel",
+          "intro": "Exercícios discretos para o assoalho pélvico com ritmo tátil suave, histórico privado e lembretes."
+        },
+        "de": {
+          "name": "Cadea",
+          "desc": "Geführtes Beckenbodentraining",
+          "intro": "Diskretes tägliches Kegel-Training mit sanftem Haptik-Takt, privatem Verlauf und Erinnerungen."
+        },
+        "fr": {
+          "name": "Cadea",
+          "desc": "Exercices de Kegel guidés",
+          "intro": "Séances discrètes du périnée avec rythme haptique doux, suivi privé et rappels quotidiens."
+        },
+        "hi": {
+          "name": "Cadea",
+          "desc": "गाइडेड केगेल और पेल्विक केयर",
+          "intro": "हल्के हैप्टिक रिदम, निजी प्रोग्रेस लॉग और स्मार्ट रिमाइंडर के साथ रोजाना पेल्विक फ्लोर अभ्यास।"
+        },
+        "id": {
+          "name": "Cadea",
+          "desc": "Latihan Kegel & Dasar Panggul",
+          "intro": "Panduan latihan Kegel harian yang privat dengan ritme haptik lembut, log progres, dan pengingat."
+        },
+        "vi": {
+          "name": "Cadea",
+          "desc": "Tập Kegel & Sàn chậu có hướng dẫn",
+          "intro": "Bài tập sàn chậu kín đáo hằng ngày với nhịp rung nhẹ nhàng, nhật ký riêng tư và lời nhắc thông minh."
+        }
+      }
+    },
+    {
+      "id": "cesara",
+      "packageName": "com.sufu.cesara",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/cesara.png",
+      "order": 10,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Cesara",
+          "desc": "C-Section & Scar Recovery",
+          "intro": "Calm, structured postpartum C-section recovery checklists, scar care routines, and milestone journaling."
+        },
+        "zh-CN": {
+          "name": "Cesara",
+          "desc": "剖腹产护理与疤痕恢复",
+          "intro": "陪伴产后妈妈的剖腹产恢复助手，提供分阶段护理清单、疤痕修护节律与日常康复记录。"
+        },
+        "zh-TW": {
+          "name": "Cesara",
+          "desc": "剖腹產護理與疤痕修護",
+          "intro": "陪伴產後媽媽的剖腹產復原助手，提供分階段護理清單、疤痕照護排程與日常康復紀錄。"
+        },
+        "ja": {
+          "name": "Cesara",
+          "desc": "帝王切開＆傷あとケア記録",
+          "intro": "産後の帝王切開リカバリーに寄り添うチェックリスト、傷あとケア習慣、日々の体調ログ。"
+        },
+        "ko": {
+          "name": "Cesara",
+          "desc": "제왕절개 & 흉터 회복 케어",
+          "intro": "산후 제왕절개 회복을 위한 단계별 체크리스트, 흉터 관리 루틴, 회복 일지 기록 도우미."
+        },
+        "es": {
+          "name": "Cesara",
+          "desc": "Recuperación de cesárea y cicatriz",
+          "intro": "Guía tranquila para el posparto por cesárea con rutinas de cuidado de cicatriz y diario de avances."
+        },
+        "pt-BR": {
+          "name": "Cesara",
+          "desc": "Recuperação pós-cesárea e cicatriz",
+          "intro": "Rotinas serenas de recuperação pós-cesárea, cuidados com a cicatriz e diário de evolução."
+        },
+        "de": {
+          "name": "Cesara",
+          "desc": "Kaiserschnitt- & Narbenpflege",
+          "intro": "Strukturierte Begleitung nach dem Kaiserschnitt mit Narbenpflege-Routinen und Heilungstagebuch."
+        },
+        "fr": {
+          "name": "Cesara",
+          "desc": "Récupération césarienne et cicatrice",
+          "intro": "Suivi post-partum apaisant après césarienne avec routines de soin de cicatrice et journal d'étapes."
+        },
+        "hi": {
+          "name": "Cesara",
+          "desc": "सी-सेक्शन और स्कार रिकवरी",
+          "intro": "प्रसव के बाद सी-सेक्शन रिकवरी के लिए शांत चेकलिस्ट, स्कार केयर रूटीन और दैनिक रिकवरी डायरी।"
+        },
+        "id": {
+          "name": "Cesara",
+          "desc": "Pemulihan Caesar & Bekas Luka",
+          "intro": "Panduan pemulihan pasca operasi caesar dengan daftar perawatan harian dan rutinitas bekas luka."
+        },
+        "vi": {
+          "name": "Cesara",
+          "desc": "Phục hồi sau sinh mổ & chăm sóc sẹo",
+          "intro": "Lộ trình phục hồi sau sinh mổ nhẹ nhàng với danh sách chăm sóc sẹo và nhật ký hồi phục hằng ngày."
+        }
+      }
+    },
+    {
+      "id": "book",
+      "packageName": "com.sufu.book",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/book.png",
+      "order": 11,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Book of Answers",
+          "desc": "AI Wisdom & Insights",
+          "intro": "Open a thoughtful daily prompt and AI-guided reflection whenever you want fresh inspiration."
+        },
+        "zh-CN": {
+          "name": "答案之书 AI",
+          "desc": "AI 灵感解惑与每日指引",
+          "intro": "迷茫时随手翻开一页，结合 AI 轻盈洞察为你提供全新的思考切角与每日灵感。"
+        },
+        "zh-TW": {
+          "name": "答案之書 AI",
+          "desc": "AI 靈感解惑與每日指引",
+          "intro": "迷惘時隨手翻開一頁，結合 AI 洞察為你提供全新的思考視角與靈感。"
+        },
+        "ja": {
+          "name": "Book of Answers",
+          "desc": "AI インスピレーション辞典",
+          "intro": "迷ったときにページをめくり、AI の視点から毎日の気づきを得られます。"
+        },
+        "ko": {
+          "name": "Book of Answers",
+          "desc": "AI 지혜와 매일의 영감",
+          "intro": "고민이 있을 때 한 페이지를 펼치면 AI가 새로운 시각과 영감을 전해줍니다."
+        },
+        "es": {
+          "name": "Book of Answers",
+          "desc": "Sabiduría e ideas con IA",
+          "intro": "Abre una reflexión diaria guiada por IA cuando busques nueva inspiración."
+        },
+        "pt-BR": {
+          "name": "Book of Answers",
+          "desc": "Sabedoria e ideias com IA",
+          "intro": "Abra uma reflexão diária guiada por IA sempre que quiser nova inspiração."
+        },
+        "de": {
+          "name": "Book of Answers",
+          "desc": "KI-Impulse & Inspiration",
+          "intro": "Öffne jederzeit eine tägliche KI-Reflexion für frische Denkanstöße."
+        },
+        "fr": {
+          "name": "Book of Answers",
+          "desc": "Sagesse et idées par IA",
+          "intro": "Ouvrez une réflexion quotidienne guidée par l'IA pour trouver l'inspiration."
+        },
+        "hi": {
+          "name": "Book of Answers",
+          "desc": "AI ज्ञान व दैनिक प्रेरणा",
+          "intro": "नई प्रेरणा के लिए कभी भी एक पेज खोलें और AI मार्गदर्शन पाएं।"
+        },
+        "id": {
+          "name": "Book of Answers",
+          "desc": "Wawasan & Inspirasi AI",
+          "intro": "Buka refleksi harian dipandu AI kapan pun butuh sudut pandang baru."
+        },
+        "vi": {
+          "name": "Book of Answers",
+          "desc": "Gợi ý & cảm hứng từ AI",
+          "intro": "Mở một trang suy ngẫm mỗi ngày cùng góc nhìn AI khi bạn cần cảm hứng mới."
+        }
+      }
+    },
+    {
+      "id": "divifish",
+      "packageName": "com.sufu.future.app",
+      "iconUrl": "https://raw.githubusercontent.com/SufuTeam/sufu-apps-catalog/main/icons/divifish.png",
+      "order": 12,
+      "enabled": true,
+      "locales": {
+        "en": {
+          "name": "Divi Fish",
+          "desc": "Dividend Portfolio Tracker",
+          "intro": "Track dividend income, yield forecasts, and long-term cashflow milestones clearly in one place."
+        },
+        "zh-CN": {
+          "name": "Divi Fish",
+          "desc": "股息与长期投资记录",
+          "intro": "清晰记录持仓股息日历、年度派息现金流与复利目标的长期投资助手。"
+        },
+        "zh-TW": {
+          "name": "Divi Fish",
+          "desc": "股息與長期投資紀錄",
+          "intro": "清晰紀錄持股股息日曆、年度配息現金流與複利目標的長期投資助手。"
+        },
+        "ja": {
+          "name": "Divi Fish",
+          "desc": "配当ポートフォリオ管理",
+          "intro": "配当金カレンダーや利回り予測、長期キャッシュフローを一目で管理。"
+        },
+        "ko": {
+          "name": "Divi Fish",
+          "desc": "배당 투자 포트폴리오 트래커",
+          "intro": "배당금 일정, 배당 수익률, 장기 현금 흐름 목표를 한곳에서 명확하게 추적합니다."
+        },
+        "es": {
+          "name": "Divi Fish",
+          "desc": "Seguimiento de dividendos",
+          "intro": "Controla tus ingresos por dividendos, rentabilidad y flujo de caja a largo plazo."
+        },
+        "pt-BR": {
+          "name": "Divi Fish",
+          "desc": "Controle de dividendos",
+          "intro": "Acompanhe proventos, dividend yield e metas de renda passiva em um só lugar."
+        },
+        "de": {
+          "name": "Divi Fish",
+          "desc": "Dividenden-Portfolio-Tracker",
+          "intro": "Behalte Dividendenkalender, Renditeprognosen und langfristigen Cashflow im Blick."
+        },
+        "fr": {
+          "name": "Divi Fish",
+          "desc": "Suivi de portefeuille dividendes",
+          "intro": "Suivez clairement vos dividendes, rendements et objectifs de trésorerie."
+        },
+        "hi": {
+          "name": "Divi Fish",
+          "desc": "डिविडेंड पोर्टफ़ोलियो ट्रैकर",
+          "intro": "डिविडेंड आय, यील्ड और दीर्घकालिक कैशफ़्लो लक्ष्य एक स्थान पर ट्रैक करें।"
+        },
+        "id": {
+          "name": "Divi Fish",
+          "desc": "Pelacak Portofolio Dividen",
+          "intro": "Pantau jadwal dividen, imbal hasil, dan target arus kas jangka panjang."
+        },
+        "vi": {
+          "name": "Divi Fish",
+          "desc": "Theo dõi cổ tức & danh mục",
+          "intro": "Theo dõi lịch chia cổ tức, tỷ suất sinh lời và mục tiêu dòng tiền dài hạn."
+        }
+      }
+    }
+  ]
+}
